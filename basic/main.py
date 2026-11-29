@@ -26,5 +26,3 @@ average_drift = total_drift / len(drift)
 print("Total Drift:", total_drift)
 print("Average Drift:", average_drift)
 
-
-

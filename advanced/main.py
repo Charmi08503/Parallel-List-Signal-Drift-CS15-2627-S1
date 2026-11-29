@@ -71,3 +71,4 @@ print("Signal Quality Results")
 print("Excellent:", excellent)
 print("Acceptable:", acceptable)
 print("Poor:", poor)
+

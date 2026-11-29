@@ -7,5 +7,24 @@ received = [
 ]
 
 
+drift = []
+
+for index in range(len(expected)):
+    absolute_drift = abs(expected[index] - received[index])
+
+    drift.append(absolute_drift)
+
+    print("Expected:", expected[index])
+    print("Received:", received[index])
+    print("Drift:   ", absolute_drift)
+    print()
+
+total_drift = sum(drift)
+
+average_drift = total_drift / len(drift)
+
+print("Total Drift:", total_drift)
+print("Average Drift:", average_drift)
+
 
 
